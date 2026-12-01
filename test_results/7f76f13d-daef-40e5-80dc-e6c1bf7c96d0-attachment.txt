@@ -1,0 +1,24 @@
+Method: POST
+https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+{"status":"OK","place_id":"e27e2dc32e8b1d25286f089604dae2fd","scope":"APP","reference":"a4f0fac6624f538db98128161e4ba3ada4f0fac6624f538db98128161e4ba3ad","id":"a4f0fac6624f538db98128161e4ba3ad"}
+Success: Status code is 200
+All fields exist
+status is right
+Method: GET
+https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=e27e2dc32e8b1d25286f089604dae2fd
+{"location":{"latitude":"-38.383494","longitude":"33.427362"},"accuracy":"50","name":"Frontline house","phone_number":"(+91) 983 893 3937","address":"29, side layout, cohen 09","types":"shoe park,shop","website":"http:\/\/google.com","language":"French-IN"}
+Success: Status code is 200
+address is right
+Method: PUT
+https://rahulshettyacademy.com/maps/api/place/update/json?key=qaclick123
+{"msg":"Address successfully updated"}
+Success: Status code is 200
+All fields exist
+msg is right
+Method: DELETE
+https://rahulshettyacademy.com/maps/api/place/delete/json?key=qaclick123
+{"status":"OK"}
+Success: Status code is 200
+All fields exist
+status is right
+All operations successful
